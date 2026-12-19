@@ -1,0 +1,15 @@
+# Python / Django
+backend/venv/
+backend/db.sqlite3
+__pycache__/
+*.pyc
+
+# Flutter / IDE (local machine files)
+app/build/
+app/.dart_tool/
+.idea/
+*.iml
+.flutter-plugins-dependencies
+**/ephemeral/
+**/.cxx/
+.kotlin/
