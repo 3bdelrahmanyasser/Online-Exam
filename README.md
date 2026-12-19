@@ -15,62 +15,62 @@
 </p>
 
 <p align="center">
-  <a href="#-highlights">Highlights</a> ·
-  <a href="#-quick-start">Quick start</a> ·
-  <a href="#-how-it-works">How it works</a> ·
-  <a href="#-data-model">Data model</a> ·
-  <a href="#-api">API</a> ·
-  <a href="#-project-structure">Structure</a>
+  <a href="#highlights">Highlights</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#data-model">Data model</a> ·
+  <a href="#api">API</a> ·
+  <a href="#project-structure">Structure</a>
 </p>
 
 ---
 
-## ✨ Highlights
+## Highlights
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>⏱️ Fair timer</h3>
+      <h3>Fair timer</h3>
       The countdown follows the <b>server clock</b>, not the phone. When time ends the server auto-submits the saved answers.
     </td>
     <td width="33%" valign="top">
-      <h3>🔒 No answer leaks</h3>
+      <h3>No answer leaks</h3>
       Correct answers are <b>never sent</b> to the student before the result. One attempt per student per exam.
     </td>
     <td width="33%" valign="top">
-      <h3>💾 Autosave</h3>
+      <h3>Autosave</h3>
       Answers are saved every 30 seconds and when the student leaves, so a dropped connection does not lose work.
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <h3>📊 Results & stats</h3>
+      <h3>Results & stats</h3>
       Per-student scores, plus average, highest and lowest for each exam.
     </td>
     <td valign="top">
-      <h3>📤 Export</h3>
+      <h3>Export</h3>
       Download results as <b>Excel</b> or <b>CSV</b>, protected against spreadsheet formula injection.
     </td>
     <td valign="top">
-      <h3>🛡️ Three roles</h3>
+      <h3>Three roles</h3>
       Admin, Teacher and Student, each with their own screens and server-side permissions.
     </td>
   </tr>
 </table>
 
-### 👥 What each role does
+### What each role does
 
 | Role | What they can do |
 |------|------------------|
-| 🛡️ **Admin** | Add, edit, deactivate and delete users. Assign the Student, Teacher or Admin role. |
-| 👩‍🏫 **Teacher** | Create and edit draft exams, add multiple-choice and true/false questions, publish to chosen students, read results and export them. |
-| 🎒 **Student** | See assigned exams and their state, take an exam with a live countdown, see the result right after submitting. |
-| 🔐 **Everyone** | Log in by email and reset a forgotten password with a one-time code. |
+| **Admin** | Add, edit, deactivate and delete users. Assign the Student, Teacher or Admin role. |
+| **Teacher** | Create and edit draft exams, add multiple-choice and true/false questions, publish to chosen students, read results and export them. |
+| **Student** | See assigned exams and their state, take an exam with a live countdown, see the result right after submitting. |
+| **Everyone** | Log in by email and reset a forgotten password with a one-time code. |
 
 All **14 use cases** from the analysis phase are implemented, in four groups: accounts, exam management, taking exams and results.
 
 <details>
-<summary><b>🧠 Rules the system enforces</b></summary>
+<summary><b>Rules the system enforces</b></summary>
 
 - An exam can be edited only while it is a **draft**, and cannot be deleted once students have attempts.
 - Publishing needs at least one question, at least one active student and an end time in the future.
@@ -81,7 +81,7 @@ All **14 use cases** from the analysis phase are implemented, in four groups: ac
 
 ---
 
-## 🚀 Quick start
+## Quick start
 
 You need **Python 3.12+** and **Flutter**. Start the backend first, then the app.
 
@@ -118,10 +118,10 @@ flutter run
 
 - Log in by **email**. The superuser is the Admin. Create a Teacher and a Student from the Admin screen.
 - Password-reset codes are printed in the `runserver` console, so no real email is sent.
-- The Android emulator reaches the backend at `http://10.0.2.2:8000` (default). Chrome and desktop use `http://127.0.0.1:8000`. You can change the address from the ⚙️ icon on the login screen.
+- The Android emulator reaches the backend at `http://10.0.2.2:8000` (default). Chrome and desktop use `http://127.0.0.1:8000`. You can change the address from the gear icon on the login screen.
 - Android needs the INTERNET permission and `usesCleartextTraffic="true"` in `AndroidManifest.xml` (already set).
 
-### 🎬 Try the full flow
+### Try the full flow
 
 1. **Admin** creates a Teacher and a Student.
 2. **Teacher** creates an exam, adds questions and publishes it to the student.
@@ -130,7 +130,7 @@ flutter run
 
 ---
 
-## 🧭 How it works
+## How it works
 
 ### Architecture
 
@@ -192,7 +192,7 @@ stateDiagram-v2
 
 ---
 
-## 🗄️ Data model
+## Data model
 
 ```mermaid
 erDiagram
@@ -242,7 +242,7 @@ erDiagram
 
 ---
 
-## 🔌 API
+## API
 
 Base path `/api/`. Authentication uses a token: `Authorization: Token <key>`.
 
@@ -267,7 +267,7 @@ Base path `/api/`. Authentication uses a token: `Authorization: Token <key>`.
 
 ---
 
-## 🧱 Project structure
+## Project structure
 
 ```
 exam_platform/
@@ -286,7 +286,7 @@ exam_platform/
 
 ---
 
-## 📝 Notes
+## Notes
 
 - Development settings only (`DEBUG = True`, `ALLOWED_HOSTS = ["*"]`, the default Django `SECRET_KEY`). Not for production.
 - Built for the Software Engineering course (SAD301) at Benha National University.
